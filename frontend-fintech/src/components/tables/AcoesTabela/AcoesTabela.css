@@ -1,0 +1,16 @@
+.tabela-dados-acoes {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.editar {
+    color: #78b2a3 !important;
+    text-decoration: none;
+}
+
+.excluir {
+    color: #dc3545 !important;
+    text-decoration: none;
+}

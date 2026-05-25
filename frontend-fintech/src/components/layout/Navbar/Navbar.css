@@ -1,0 +1,33 @@
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-left: 24px;
+    margin-right: auto;
+}
+
+.main-nav a {
+    color: #ffffff;
+    font-weight: 600;
+    padding: 8px 10px;
+    text-decoration: none;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: #ffffff;
+    transform: translateY(1px);
+}
+
+@media (max-width: 900px) {
+    .main-nav {
+        justify-content: center;
+        margin-left: 0;
+        margin-right: 0;
+        width: auto;
+    }
+
+    .main-nav a {
+        text-align: center;
+    }
+}

@@ -1,0 +1,82 @@
+.cabecalho {
+    border-radius: 0 0 10px 10px;
+}
+
+.cabecalho-web {
+    align-items: center;
+    gap: 24px;
+}
+
+.cabecalho-web-menu {
+    align-items: center;
+    display: flex;
+    flex: 1;
+    gap: 8px;
+}
+
+.cabecalho-mobile {
+    display: grid;
+    gap: 12px;
+}
+
+.cabecalho-mobile .brand-block {
+    justify-items: center;
+}
+
+.cabecalho-mobile-menu {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+}
+
+.font-fintech {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.brand-block {
+    display: grid;
+    line-height: 1.2;
+}
+
+.brand-block span {
+    font-size: 13px;
+}
+
+.perfil-menu {
+    position: relative;
+}
+
+.perfil-menu-link {
+    background-color: transparent;
+    border: 0;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 8px 10px;
+    text-decoration: none;
+}
+
+.perfil-menu-link:hover,
+.perfil-menu-link:focus {
+    color: #ffffff;
+    transform: translateY(1px);
+}
+
+.perfil-menu-opcoes {
+    border: none;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+    min-width: 150px;
+}
+
+.cabecalho-web .perfil-menu-opcoes {
+    left: auto;
+    right: 0;
+}
+
+.cabecalho-mobile .perfil-menu-opcoes {
+    left: 50%;
+    text-align: center;
+    transform: translateX(-50%);
+}

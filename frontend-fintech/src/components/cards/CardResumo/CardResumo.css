@@ -1,0 +1,16 @@
+.card-resumo {
+    display: grid;
+    gap: 8px;
+    min-height: 120px;
+    padding: 18px;
+}
+
+.card-resumo-titulo,
+.card-resumo-detalhe {
+    color: #607d8b;
+}
+
+.card-resumo-valor {
+    color: #263238;
+    font-size: 25px;
+}

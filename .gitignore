@@ -1,0 +1,16 @@
+# Backend
+backend-fintech/target/
+backend-fintech/src/main/resources/application.properties
+
+# Frontend
+frontend-fintech/node_modules/
+frontend-fintech/dist/
+
+# Ambiente
+.env
+
+# Sistema/IDE
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,6 @@
+.campo-formulario {
+    color: #263238;
+    display: grid;
+    font-size: 14px;
+    gap: 6px;
+}

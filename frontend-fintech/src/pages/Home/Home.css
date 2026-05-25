@@ -1,0 +1,25 @@
+.resumo-grid {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.atalhos-home {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.atalhos-home a {
+    background-color: #78b2a3;
+    border-radius: 20px;
+    color: #ffffff;
+    padding: 10px 18px;
+    text-decoration: none;
+}
+
+@media (max-width: 900px) {
+    .resumo-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,22 @@
+.page-shell {
+    margin: 2rem;
+}
+
+.login-shell {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 24px;
+}
+
+.content-section {
+    display: grid;
+    gap: 22px;
+}
+
+@media (max-width: 900px) {
+    .page-shell {
+        margin: 1rem;
+    }
+}
