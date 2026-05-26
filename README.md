@@ -31,7 +31,7 @@ A aplicação permite:
 - acessar uma tela de perfil;
 - tratar rotas inexistentes com página 404.
 
-O projeto foi desenvolvido com foco em uma estrutura simples, organizada e funcional para demonstrar a integração entre as camadas da aplicação.
+O projeto foi desenvolvido com foco em organizanização e funcionalidade para demonstrar a integração entre as camadas da aplicação.
 
 ---
 
@@ -122,15 +122,6 @@ O frontend abre em:
 http://localhost:5173
 ```
 
-## Login de teste
-
-```text
-email: teste@fintech.com
-senha: 123456
-
-ou "Cadastrar novo usuário"
-```
-
 ## Telas do frontend
 
 - Login
@@ -139,7 +130,7 @@ ou "Cadastrar novo usuário"
 - Contas
 - Movimentações
 - Perfil
-- Pagina 404
+- Pagina 404 (http://localhost:5173/pagina-inexistente)
 
 ## Regras do resumo financeiro
 
@@ -157,7 +148,7 @@ Login:
 ```json
 {
     "email": "teste@fintech.com",
-    "senha": "123456"
+    "senha": "123456",
 }
 ```
 
@@ -167,8 +158,7 @@ Ou criar usuário:
 {
     "nome": "Usuario Teste2",
     "email": "teste2@fintech.com",
-    "senha": "123456",
-    "status": "ATIVO"
+    "senha": "123456"
 }
 ```
 
